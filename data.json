@@ -716,5 +716,14 @@
     ],
     "link": "https://github.com/RocketChat/Rocket.Chat",
     "description": "Interoperable by design. Governed by you. Open-source, secure platform for messaging, voice, video and governed AI, built for defense and government."
+  },
+  {
+    "name": "hyperframes",
+    "category": "Video",
+    "keywords": [
+      "video ai"
+    ],
+    "link": "https://github.com/heygen-com/hyperframes",
+    "description": "AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame."
   }
 ]
