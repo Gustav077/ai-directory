@@ -725,5 +725,23 @@
     ],
     "link": "https://github.com/heygen-com/hyperframes",
     "description": "AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame."
+  },
+  {
+    "name": "headroom",
+    "category": "General",
+    "keywords": [
+      "ai tool"
+    ],
+    "link": "https://github.com/headroomlabs-ai/headroom",
+    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server."
+  },
+  {
+    "name": "QwenPaw",
+    "category": "Chatbot",
+    "keywords": [
+      "ai assistant"
+    ],
+    "link": "https://github.com/agentscope-ai/QwenPaw",
+    "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities."
   }
 ]
